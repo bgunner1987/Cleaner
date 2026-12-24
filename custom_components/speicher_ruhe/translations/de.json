@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Speicher-Ruhe",
+        "description": "Friert nach dem Start alles ein, was Home Assistant angelegt hat, damit Pythons große Speicherbereinigung nicht mehr ganz HA anhält. Nachts um 3:30 Uhr wird einmal aufgefrischt."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Speicher-Ruhe ist schon eingerichtet."
+    }
+  }
+}
