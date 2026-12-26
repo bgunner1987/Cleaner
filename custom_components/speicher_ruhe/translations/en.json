@@ -5,9 +5,27 @@
         "title": "Speicher-Ruhe",
         "description": "Freezes everything Home Assistant created at startup so that Python's full garbage collection no longer pauses all of Home Assistant. Refreshed once every night at 3:30."
       }
-    },
-    "abort": {
-      "single_instance_allowed": "Speicher-Ruhe is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "laengste_pause": {
+        "name": "Longest pause",
+        "state_attributes": {
+          "aufraeumen_dauerte_s": {
+            "name": "Last cleanup duration (s)"
+          },
+          "eingefroren_um": {
+            "name": "Frozen at"
+          },
+          "eingefrorene_objekte": {
+            "name": "Frozen objects"
+          },
+          "laeufe_letzte_stunde": {
+            "name": "Runs in the last hour"
+          }
+        }
+      }
     }
   }
 }

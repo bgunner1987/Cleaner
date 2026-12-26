@@ -1,0 +1,122 @@
+rules:
+  # Bronze
+  action-setup:
+    status: exempt
+    comment: Die Integration hat keine Aktionen.
+  appropriate-polling:
+    status: done
+    comment: >-
+      Einmal pro Minute wird nur ein Wert im Speicher gelesen, weil das Fenster der
+      letzten Stunde weiterwandert.
+  brands:
+    status: done
+    comment: Eigenes Symbol in brand/.
+  common-modules:
+    status: done
+    comment: Es gibt weder Coordinator noch gemeinsame Basisklasse.
+  config-flow: done
+  config-flow-test-coverage: done
+  dependency-transparency:
+    status: exempt
+    comment: Keine externen Abhängigkeiten, nur Pythons eigenes Modul gc.
+  docs-actions:
+    status: exempt
+    comment: Die Integration hat keine Aktionen.
+  docs-conditions:
+    status: exempt
+    comment: Die Integration hat keine Bedingungen.
+  docs-high-level-description: done
+  docs-installation-instructions: done
+  docs-removal-instructions: done
+  docs-triggers:
+    status: exempt
+    comment: Die Integration hat keine Auslöser.
+  entity-event-setup: done
+  entity-unique-id: done
+  has-entity-name: done
+  runtime-data: done
+  test-before-configure:
+    status: exempt
+    comment: Es wird keine Verbindung zu einem Gerät oder Dienst aufgebaut.
+  test-before-setup:
+    status: exempt
+    comment: Arbeitet nur im eigenen Python-Prozess, es gibt nichts zu prüfen.
+  unique-config-entry:
+    status: done
+    comment: single_config_entry im Manifest.
+
+  # Silver
+  action-exceptions:
+    status: exempt
+    comment: Keine Aktionen, nur eine lesende Plattform (sensor).
+  config-entry-unloading: done
+  docs-configuration-parameters:
+    status: exempt
+    comment: Es gibt keine Optionen.
+  docs-installation-parameters:
+    status: exempt
+    comment: Beim Einrichten wird nichts abgefragt.
+  entity-unavailable:
+    status: done
+    comment: >-
+      Der Wert wird im eigenen Prozess gemessen. Es gibt kein Gerät und keinen
+      Dienst, der ausfallen könnte.
+  integration-owner: done
+  log-when-unavailable:
+    status: done
+    comment: Es gibt keine Verbindung, deren Ausfall zu melden wäre.
+  parallel-updates: done
+  reauthentication-flow:
+    status: exempt
+    comment: Keine Anmeldung nötig.
+  test-coverage: done
+
+  # Gold
+  devices: done
+  diagnostics: done
+  discovery:
+    status: exempt
+    comment: Es gibt kein Gerät und keinen Dienst, der sich finden ließe.
+  discovery-update-info:
+    status: exempt
+    comment: Es gibt kein Gerät und keinen Dienst, der sich finden ließe.
+  docs-data-update: done
+  docs-examples: done
+  docs-known-limitations: done
+  docs-supported-devices:
+    status: exempt
+    comment: Bindet keine Geräte ein.
+  docs-supported-functions: done
+  docs-troubleshooting: done
+  docs-use-cases: done
+  dynamic-devices:
+    status: exempt
+    comment: Genau ein festes Gerät (Dienst), das mit dem Eintrag kommt und geht.
+  entity-category: done
+  entity-device-class: done
+  entity-disabled-by-default:
+    status: exempt
+    comment: Nur ein Sensor. Er ist der Nachweis der Wirkung und ändert sich selten.
+  entity-translations: done
+  exception-translations:
+    status: exempt
+    comment: Die Integration löst selbst keine Ausnahmen aus.
+  icon-translations: done
+  reconfiguration-flow:
+    status: exempt
+    comment: Es gibt keine Einstellungen.
+  repair-issues:
+    status: exempt
+    comment: Kein Fall bekannt, in dem man selbst etwas reparieren müsste.
+  stale-devices:
+    status: exempt
+    comment: Genau ein festes Gerät (Dienst), das mit dem Eintrag kommt und geht.
+
+  # Platinum
+  async-dependency:
+    status: exempt
+    comment: Keine externen Abhängigkeiten.
+  inject-websession:
+    status: exempt
+    comment: Keine HTTP-Anfragen.
+  strict-typing: done

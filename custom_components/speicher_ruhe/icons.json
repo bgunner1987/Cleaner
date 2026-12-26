@@ -1,0 +1,9 @@
+{
+  "entity": {
+    "sensor": {
+      "laengste_pause": {
+        "default": "mdi:timer-pause-outline"
+      }
+    }
+  }
+}
